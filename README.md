@@ -16,11 +16,6 @@ The benchmark data belong to their authors. The scripts download them from the o
 | Coupled electric drives (CE8) | [nonlinear_benchmarks](https://github.com/MaartenSchoukens/nonlinear_benchmarks) 1.0.1 | run `CED.ipynb` | Wigren, T., Schoukens, M. (2017). Coupled electric drives data set and reference models. Technical report, Uppsala University |
 | Silverbox | [nonlinear_benchmarks](https://github.com/MaartenSchoukens/nonlinear_benchmarks) 1.0.1 | run `Silverbox_arrow_validation_SysIdentPy.ipynb` | Wigren, T., Schoukens, J. (2013). Three free data sets for development and benchmarking in nonlinear system identification. *European Control Conference*, 2933–2938 |
 
-## Third-party MATLAB functions (not redistributed)
-
-The identification code calls the following functions of a NARMAX toolbox written by other authors (E. Mendes and L. A. Aguirre, ACSE Sheffield and UFMG). They are not included here. Place them in `code/` before running the MATLAB scripts. Please contact the authors of this repository for details.
-
-`genterms.m`, `orthreg.m`, `get_info.m`, `build_pr.m`, `build_no.m`, `house.m`, `rowhouse.m`, `apply_qr.m`, `housels.m`, `shift_col.m`
 
 ## Requirements
 
